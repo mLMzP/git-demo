@@ -1,1 +1,2 @@
 Este es mi primer fichero para practicar git
+y ahora agrego esto
